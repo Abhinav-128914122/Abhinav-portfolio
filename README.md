@@ -1,4 +1,4 @@
-<h1>Hi, I'm Shiva reddy Nimmala <br/><a href="https://github.com/shivareddy2357/github-portfolio">Programmer</a>
+<h1>Hi, I'm Abhinav Goli <br/><a href="https://github.com/Abhinav-128914122/Abhinav-portfolio">Full Stack Developer</a>
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
@@ -40,10 +40,10 @@
 <h2>🎓 Education</h2>
 
 - <b>B.Tech in Information Technology</b>, Swami Vivekananda Institute of Technology (2019 – 2023)  
-  CGPA: 6.8  
+  CGPA: 7.8  
 
 - <b>Intermediate</b>, Narayana Junior College (2017 – 2019)  
-  Percentage: 94%
+  Percentage: 95.9%
   <h2>🛠 Skills & Tools</h2>
 
 ![Java](https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java)
@@ -68,22 +68,22 @@
 
 **<h2>🌐 Connect with Me</h2>
 
-📧 Email: <a href="mailto:reddyshiva2357@gmail.com">reddyshiva2357@gmail.com</a>  
-📱 Phone: ‪+91 7032969641‬  
-🔗 LinkedIn: <a href="https://www.linkedin.com/in/shiva-reddy-nimmala-6659151b1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">shiva-reddy-nimmala</a>  
+📧 Email: <a href="mailto:goliabhinav789@gmail.com">goliabhinav789@gmail.com</a>  
+📱 Phone: ‪+91 8142702373‬  
+🔗 LinkedIn: <a href="http://www.linkedin.com/in/goli-abhinav-2bbb3a231" target="_blank">Abhinav Goli</a>  
 
 ---
 
 <h2>✨ Badges</h2>
 
-<a href="mailto:reddyshiva2357@gmail.com">
+<a href="mailto:goliabhinav789@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" alt="Email Badge"/>
 </a>
 
-<a href="https://www.linkedin.com/in/shiva-reddy-nimmala-6659151b1?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="_blank">
+<a href="http://www.linkedin.com/in/goli-abhinav-2bbb3a231" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn Badge"/>
 </a>
 
-<a href="tel:‪+917032969641‬">
+<a href="tel:‪+918142702373‬">
   <img src="https://img.shields.io/badge/Phone-Call-green?style=for-the-badge&logo=whatsapp" alt="Phone Badge"/>
 </a>**
